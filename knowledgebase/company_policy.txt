@@ -1,0 +1,40 @@
+ABC Technologies Company Policy
+
+1. Support Hours
+- Monday to Friday
+- 9:00 AM – 6:00 PM UTC
+- Critical incidents are handled 24/7.
+
+2. Refund Policy
+- Refunds may be requested within 30 days of purchase.
+- Annual subscriptions qualify only if usage is below 20%.
+- All refunds require supervisor approval.
+- Refunds are processed within 5–7 business days after approval.
+
+3. Subscription Cancellation
+- Customers may cancel at any time.
+- Access remains active until the current billing cycle ends.
+- No partial refunds are issued after the refund eligibility period.
+
+4. Password Policy
+- Minimum 8 characters
+- At least one uppercase letter
+- One lowercase letter
+- One number
+- One special character
+
+5. Account Security
+- MFA is recommended.
+- Suspicious logins may temporarily lock an account.
+- Customers should report unauthorized access immediately.
+
+6. Data Privacy
+- Customer data is encrypted in transit and at rest.
+- Data is never sold to third parties.
+- Logs are retained for 90 days.
+
+7. Service Level Agreement
+- Critical issues: within 2 hours
+- High priority: within 8 hours
+- Normal issues: within 24 hours
+- Low priority: within 48 hours

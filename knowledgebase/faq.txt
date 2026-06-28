@@ -1,0 +1,19 @@
+ABC Technologies Frequently Asked Questions
+
+Q: How do I reset my password?
+A: Click 'Forgot Password' on the login page.
+
+Q: How long do refunds take?
+A: Normally 5–7 business days after supervisor approval.
+
+Q: Can I upgrade my plan?
+A: Yes. Upgrades take effect immediately.
+
+Q: Do you offer a free trial?
+A: Yes. A 14-day free trial is available.
+
+Q: How do I contact support?
+A: Email support@abctech.example or use the in-app chat.
+
+Q: What browsers are supported?
+A: Latest versions of Chrome, Edge, Firefox, and Safari.

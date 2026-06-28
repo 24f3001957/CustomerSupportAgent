@@ -1,0 +1,10 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+faiss-cpu
+sentence-transformers
+ollama
+rich

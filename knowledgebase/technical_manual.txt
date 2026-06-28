@@ -1,0 +1,31 @@
+ABC Technologies Technical Manual
+
+Login Issues
+- Verify username and password.
+- Reset password if needed.
+- Clear browser cache.
+- Ensure internet connectivity.
+
+Application Crashes
+Possible causes:
+- Outdated browser
+- Corrupted cache
+- Insufficient RAM
+
+Resolution:
+1. Restart application.
+2. Clear cache.
+3. Update browser.
+4. Reinstall desktop client.
+
+File Upload Problems
+Supported:
+PDF, DOCX, XLSX, PNG, JPG
+Maximum size: 100 MB
+
+Performance Issues
+- Close unused applications.
+- Use latest Chrome, Edge, or Firefox.
+- Disable conflicting browser extensions.
+
+If issues persist, contact Technical Support with screenshots and error logs.

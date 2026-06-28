@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# SQLite
+*.db
+
+# FAISS Indexes
+faiss_db/
+
+# Python cache
+.pytest_cache/
+
+# macOS
+.DS_Store
