@@ -1,26 +1,78 @@
+# ==========================
 # Python
+# ==========================
+
 __pycache__/
 *.py[cod]
 *.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
 
+# ==========================
 # Virtual Environments
+# ==========================
+
 venv/
+.venv/
+env/
+ENV/
+
+# ==========================
+# Environment Variables
+# ==========================
+
 .env
+.env.*
 
-# VS Code
+# ==========================
+# IDE
+# ==========================
+
 .vscode/
+.idea/
 
+# ==========================
 # Streamlit
+# ==========================
+
 .streamlit/
 
-# SQLite
-*.db
+# ==========================
+# Python Testing
+# ==========================
 
-# FAISS Indexes
-faiss_db/
-
-# Python cache
 .pytest_cache/
+.coverage
+htmlcov/
 
-# macOS
+# ==========================
+# SQLite
+# ==========================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================
+# FAISS Vector Stores
+# ==========================
+
+faiss_db/
+*.faiss
+*.pkl
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+
+# ==========================
+# OS Files
+# ==========================
+
 .DS_Store
+Thumbs.db
+desktop.ini
